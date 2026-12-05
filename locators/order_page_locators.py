@@ -7,8 +7,7 @@ class OrderPageLocators:
     STR_LAST_NAME = (By.XPATH, "//div//input[@placeholder='* Фамилия']")
     STR_ADDRESS = (By.XPATH, "//div//input[@placeholder='* Адрес: куда привезти заказ']")
     STR_METRO = (By.XPATH, "//div//input[@placeholder='* Станция метро']")
-    STATION_1 = (By.XPATH, "//div[text()='Преображенская площадь']")
-    STATION_2 = (By.XPATH, "//div[text()='Черкизовская']")
+    METRO_DROPDOWN_ITEM = (By.XPATH, "//button[.//div[text()='СТАНЦИЯ']]")
     STR_PHONE = (By.XPATH, "//div//input[@placeholder='* Телефон: на него позвонит курьер']")
     BTN_NEXT = (By.XPATH, "//div//button[text()='Далее']")
 
@@ -44,4 +43,15 @@ class OrderPageLocators:
     #Заказ оформлен
 
     BTN_WATCH_STATUS = (By.XPATH, "//div//button[text()='Посмотреть статус']")
-    ORDER_MODAL_HEADER = (By.XPATH, "//div[contains(@class, 'Order_ModalHeader')]")
+    ORDER_MODAL_HEADER = (By.XPATH, "//div[contains(@class, 'Order_ModalHeader')]") #Заказ оформлен
+
+    #Заголовок второго экрана Про аренду
+
+    RENT_HEADER = (By.XPATH, "//div[text()='Про аренду']")
+
+    STATION_PREOBRAZHENSKAYA = (By.XPATH, "//button[.//div[normalize-space()='Преображенская площадь']]")
+    STATION_SOKOLNIKI = (By.XPATH, "//button[.//div[normalize-space()='Сокольники']]")
+
+    METRO_DROPDOWN_LIST = (By.CLASS_NAME, 'select-search__select')
+
+

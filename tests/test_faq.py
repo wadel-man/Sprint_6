@@ -1,4 +1,5 @@
 import pytest
+import allure
 from pages.main_page import MainPage
 from locators.main_page_locators import MainPageLocators
 from data import ANSWER_TEXT_0, ANSWER_TEXT_1, ANSWER_TEXT_2, ANSWER_TEXT_3, ANSWER_TEXT_4, ANSWER_TEXT_5, ANSWER_TEXT_6, ANSWER_TEXT_7
@@ -16,6 +17,7 @@ class TestFaq:
         (MainPageLocators.QUESTION_7, MainPageLocators.ANSWER_7, ANSWER_TEXT_7),
         ])
 
+    @allure.title('Проверка, что текст вопроса соответствует ожидаемому')
     def test_faq_answer_text_matches_expected(self, driver, question_locator, answer_locator, expected_text):
         main_page = MainPage(driver)
         main_page.accept_cookies()
